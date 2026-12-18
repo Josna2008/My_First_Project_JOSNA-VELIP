@@ -1,0 +1,7 @@
+My Student Project
+
+Name:JOSNA VELIP
+Class:FY.BSC 
+Course: Computer Software Fundamentals
+
+This is my first project using GitHub.
